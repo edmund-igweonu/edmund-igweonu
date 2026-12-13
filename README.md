@@ -6,7 +6,7 @@ Looking for **NOC Technician** and **Junior Network Administrator** roles (MSP, 
 
 [LinkedIn](https://www.linkedin.com/in/edmund-igweonu-a626b6155) · [Resume](resume.pdf) · [CCNA badge](https://www.credly.com/badges/ad05c77c-b9a4-4be5-824f-0a606ec068d3/public_url) · [stigedmunds@gmail.com](mailto:stigedmunds@gmail.com)
 
-![My NOC dashboard in Grafana: syslog, heartbeats and critical events from the lab routers](https://github.com/edmund-igweonu/hybrid-physical-virtual-lab/raw/main/20-noc-in-a-box/screenshots/dashboard-overview.png)
+![My NOC dashboard in Grafana: syslog, heartbeats and critical events from the lab routers](https://github.com/edmund-igweonu/noc-in-a-box/raw/main/screenshots/dashboard-overview.png)
 
 ## By the numbers
 
@@ -21,8 +21,8 @@ Looking for **NOC Technician** and **Junior Network Administrator** roles (MSP, 
 **[northline-network-build](https://github.com/edmund-igweonu/northline-network-build)** (current)
 A 30-day ticketed build of a two-site company network on real hardware, with the ISP simulated in GNS3. Each day is one change ticket with predictions before verification. Every 7th day is a blind break-fix worked as an incident.
 
-**[NOC in a Box](https://github.com/edmund-igweonu/hybrid-physical-virtual-lab/tree/main/20-noc-in-a-box)**
-Two physical 881 sites over a GNS3 MPLS carrier with DMVPN on top, monitored with syslog, Loki and Grafana, TACACS+ accounting and Netmiko config backups. Includes [ten incident tickets](https://github.com/edmund-igweonu/hybrid-physical-virtual-lab/blob/main/20-noc-in-a-box/INCIDENTS.md) worked from the dashboard.
+**[NOC in a Box](https://github.com/edmund-igweonu/noc-in-a-box)**
+Two physical 881 sites over a GNS3 MPLS carrier with DMVPN on top, monitored with syslog, Loki and Grafana, TACACS+ accounting and Netmiko config backups. Includes [ten incident tickets](https://github.com/edmund-igweonu/noc-in-a-box/blob/main/INCIDENTS.md) worked from the dashboard.
 
 **[hybrid-physical-virtual-lab](https://github.com/edmund-igweonu/hybrid-physical-virtual-lab)**
 About two dozen topic labs mixing physical gear with GNS3 and Docker, each with configs, screenshots and notes on what broke.
